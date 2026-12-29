@@ -8,7 +8,7 @@ class Solution:
 
         k = sorted(seen)
 
-        if len(k) == len(nums):
+        if len(seen) == len(nums):
             return False
 
         return True
